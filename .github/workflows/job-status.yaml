@@ -1,4 +1,4 @@
-name: Job Status Example
+name: Job Status Example2
 on: workflow_dispatch
 jobs:
   # 1. 의도적으로 실패하는 Job
